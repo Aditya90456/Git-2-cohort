@@ -1,0 +1,6 @@
+Git  or GitHub
+Uma 
+u=> untracked 
+m=> modify 
+a=>add/ track
+commit unique id for users
